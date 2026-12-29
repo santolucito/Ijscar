@@ -1,4 +1,4 @@
-IJSCAR is a highly-selective (approx. 30% acceptance rate), open-access journal dedicated to publishing high-quality research in the field of computing and applications, with a special focus on researchers in secondary school, with **current professors and/or experts in the field of computing and applications research** providing feedback to every submission. 
+IJSCAR (part of IJSCAR Foundation) is a highly-selective (approx. 30% acceptance rate), open-access journal dedicated to publishing high-quality research in the field of computing and applications, with a special focus on researchers in secondary school, with **current professors and/or experts in the field of computing and applications research** providing feedback to every submission. 
 
 IJSCAR is meant to fill a gap in the space of academic journals for computing and high school students.
 While there are many journals that publish research in computing, there are few that are specifically designed to cater to the needs of secondary school students. 
@@ -8,7 +8,7 @@ Our goal is to, by providing a platform for young researchers to publish their w
 
 ## About IJSCAR
 
-The International Journal of Secondary Computing and Applications Research (IJSCAR) is a peer-reviewed academic journal that focuses on the latest advancements in computing and its applications broadly construed. We accept papers across a range of computing disciplines, including, but not limited to:
+The International Journal of Secondary Computing and Applications Research (IJSCAR) is a peer-reviewed academic journal (part of IJSCAR Foundation) that focuses on the latest advancements in computing and its applications broadly construed. We accept papers across a range of computing disciplines, including, but not limited to:
 
 - Artificial Intelligence (AI) / Machine Learning (ML)
 - Bioinformatics
