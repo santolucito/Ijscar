@@ -1,6 +1,6 @@
 ## Confirmation of Payment
 
-Thank you for choosing to publish with the International Journal of Secondary Computing and Applications Research (IJSCAR).
+Thank you for choosing to publish with the International Journal of Secondary Computing and Applications Research (IJSCAR Foundation).
 
 We have successfully received your payment. The next step is to complete the [article acceptance form](https://forms.gle/Xp1eKUVWSkn49j9f8). You will need to provide the following code in the form:
 
